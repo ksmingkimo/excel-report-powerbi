@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(PYTHONIOENCODING=utf-8 python clean_data.py)",
+      "Bash(PYTHONIOENCODING=utf-8 python note_parser.py)",
+      "Bash(awk -F',' 'NR>1{print $26}' contracts.csv)",
+      "Bash(awk -F',' 'NR>1{print $18}' customers.csv)",
+      "Bash(awk -F',' 'NR>1{print $30}' contracts.csv)",
+      "Bash(awk -F',' 'NR>1{print $27}' contracts.csv)",
+      "Bash(python -c \"import pandas; print\\(pandas.__version__\\)\")",
+      "Bash(python -)",
+      "Bash(export PYTHONIOENCODING=utf-8)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m 'Initial commit *)"
+    ]
+  }
+}
